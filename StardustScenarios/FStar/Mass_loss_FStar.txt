@@ -1,0 +1,75 @@
+=================================================================================
+Debris Disc Model Results: FStar (F-type Star)
+================================================================================
+Stellar Properties:
+  Luminosity: 4.68 L_sun
+  Mass: 1.44 M_sun
+  Radius: 1.5800 R_sun
+  Temperature: 6750 K
+
+Dust Injection Parameters for Fiducial Model:
+  Injection rate (m_im): 1.000000e-02 Earth masses per timestep
+  Total timesteps: 100
+  Total mass injected (m_i): 1.000000e+00 Earth masses
+  Grain distribution: Power-law (dN ∝ s^-3.5)
+  Number of grain sizes: 100
+  Grain size range: 0.01 to 3000 μm
+
+System Geometry for Fiducial Model:
+  Mean orbital radius (r_m): 100.00 au
+  Radial width (r_w): 4.2466 au
+  Inner radius (r_in): 1.00 au
+  Outer radius (r_out): 350.00 au
+
+Parametric Loop Results:
+--------------------------------------------------------------------------------
+Baseline Model - Final Mass: 4.239903e-02 Earth masses
+  Total injected: 1.000000e+00 Earth masses
+  Mass lost: 9.576010e-01 Earth masses
+  Mass loss percentage: 95.8%
+--------------------------------------------------------------------------------
+
+
+### MINIMUM GRAIN SIZE VARIATION (SM LOOP) ###
+s_min: 0.0100 um  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+s_min: 0.6352 um  |  m_f: 1.444165e-01 Earth masses  |  m_loss: 5.255835e-01 (78.4%)
+s_min: 1.2703 um  |  m_f: 5.180116e-01 Earth masses  |  m_loss: 9.198839e-02 (15.1%)
+s_min: 2.5407 um  |  m_f: 6.156366e-01 Earth masses  |  m_loss: -5.563657e-02 (-9.9%)
+
+### STELLAR DISTANCE VARIATION (RM LOOP) ###
+r_m: 50.00 au  |  m_f: 1.910254e-02 Earth masses  |  m_loss: 9.808975e-01 (98.1%)
+r_m: 100.00 au  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+r_m: 150.00 au  |  m_f: 4.487959e-02 Earth masses  |  m_loss: 9.551204e-01 (95.5%)
+r_m: 200.00 au  |  m_f: 5.014707e-02 Earth masses  |  m_loss: 9.498529e-01 (95.0%)
+
+### RADIAL WIDTH VARIATION (RW LOOP) ###
+r_w: 0.1000 au  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+r_w: 0.2500 au  |  m_f: 6.052304e-04 Earth masses  |  m_loss: 9.993948e-01 (99.9%)
+r_w: 0.5000 au  |  m_f: 8.172458e-04 Earth masses  |  m_loss: 9.991828e-01 (99.9%)
+r_w: 0.7500 au  |  m_f: 1.512492e-03 Earth masses  |  m_loss: 9.984875e-01 (99.8%)
+r_w: 1.0000 au  |  m_f: 4.018752e-03 Earth masses  |  m_loss: 9.959812e-01 (99.6%)
+
+### ASYMMETRIC PROFILE VARIATION (ASYMMETRIC LOOP) ###
+r_wr (asymmetric width): 0.0100 au  |  m_f: 4.337648e-04 Earth masses  |  m_loss: 9.995662e-01 (100.0%)
+r_wr (asymmetric width): 0.5000 au  |  m_f: 1.059270e-03 Earth masses  |  m_loss: 9.989407e-01 (99.9%)
+r_wr (asymmetric width): 1.0000 au  |  m_f: 2.218999e-03 Earth masses  |  m_loss: 9.977810e-01 (99.8%)
+r_wr (asymmetric width): 10.0000 au  |  m_f: 1.833155e-02 Earth masses  |  m_loss: 9.816684e-01 (98.2%)
+
+### POWER-LAW EXPONENT VARIATION (Q LOOP) ###
+Power-law exponent (q): 3.00  |  m_f: 7.565405e-03 Earth masses  |  m_loss: 9.924346e-01 (99.2%)
+Power-law exponent (q): 3.50  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+Power-law exponent (q): 4.00  |  m_f: 6.382591e-05 Earth masses  |  m_loss: 9.999362e-01 (100.0%)
+
+### FORCE VARIATION (ALL FORCES, GRAVITY ONLY, GRAVITY+RP) ###
+Force Model: All Forces (RP+PR+Collisions)  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+Force Model: Gravity Only  |  m_f: 9.999785e-01 Earth masses  |  m_loss: 2.153037e-05 (0.0%)
+Force Model: Gravity + Radiation Pressure (No PR)  |  m_f: 7.691757e-02 Earth masses  |  m_loss: 9.230824e-01 (92.3%)
+
+### GRAIN COMPOSITION VARIATION (COMPOSITION LOOP) ###
+Composition: AS (Astronomical Silicate)  |  m_f: 4.732094e-04 Earth masses  |  m_loss: 9.995268e-01 (100.0%)
+Composition: Carbon (Carbon 50%)  |  m_f: 9.899177e-04 Earth masses  |  m_loss: 9.990101e-01 (99.9%)
+Composition: WIC (Water Ice Crystalline 50%)  |  m_f: 1.261111e-01 Earth masses  |  m_loss: 8.738889e-01 (87.4%)
+
+================================================================================
+Analysis completed at: 2026-06-11 08:50:50.160855
+================================================================================

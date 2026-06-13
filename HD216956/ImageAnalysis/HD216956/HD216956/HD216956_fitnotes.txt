@@ -1,0 +1,11 @@
+i: bimodal behaviour in the posterior probability distribution, correlated with radius.
+
+For the combined ALMA dataset, offsets and weight rescaling factors were derived separately for the 7 mosaic pointings.
+Weight rescaling factors for the pointings (center, NW, SE, ESE, S, N, WNW) were all fixed to 0.343, as found in a previous fitting run.
+Dec/RA offsets for the pointings (center, NW, SE, ESE, S, N, WNW) are labelled, respectively, [_0,_1,_2,_3,_4,_5,_6].
+Reported astrometric offsets for each pointing are relative to the phase center of the central pointing (_0) of the observational data.
+
+The belt is known to be significantly eccentric. To keep the modelling simple, we modelled this by simply offsetting the belt geometric center from the stellar location.
+This offset was fitted for, and is reported as Delta RA_off and Delta Dec_off.
+
+Significant residual emission remains after subtraction of the best-fit model, due to at least one background source (not modelled) and likely belt substructure unaccounted for in our simple model.

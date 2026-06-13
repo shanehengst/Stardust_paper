@@ -1,0 +1,21 @@
+Grain Size blow out size(s): [np.float64(3.7121576397383587)] mu 
+Walkers: 80, Steps: 10000 
+Outer Belt 
+Maximum Likelihood Values
+s_min_ml: 16.192 mu 
+q_ml: 3.716 [-] 
+M_ml: 0.00016951 MEarth 
+M_ml_t: 0.00188761 MEarth 
+Albedo: 0.01184406 [-] 
+Emcee percentile values[18,50,85] 
+s_min: 15.264 (+2.55, -2.678) mu 
+q: 3.716 (+0.05, -0.059) [-] 
+M_s: 0.00016943 (+0.00001621, -0.00001207) MEarth
+M_s_t: 0.00188555 MEarth
+Albedo: 0.01184395 [-] 
+Maximum Likelihood Values
+chi^2: 54.82707 quality-of-fit Chi^2 [-] 
+red_chi^2: 3.65514 reduced Chi^2 [-] 
+Emcee values - Chi Values
+chi^2: 54.93082 quality-of-fit Chi^2 [-] 
+red_chi^2: 3.66205 reduced Chi^2 [-] 
